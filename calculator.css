@@ -1,0 +1,99 @@
+/* ==========================================================================
+   1. GLOBAL MATRIX CORE STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace; /* Classic hacker font */
+}
+
+body {
+    background-color: #050505; /* Deep cyber black */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Calculator Body Frame */
+.calculator {
+    background: #111111;
+    border: 3px solid #00ff41; /* Neon Matrix Green border */
+    border-radius: 10px;
+    padding: 20px;
+    width: 340px; /* Slightly wider to easily fit text + numbers */
+    box-shadow: 0 0 20px #00ff41; /* Glowing effect */
+}
+
+/* Digital Output Display Screen */
+#display {
+    width: 100%;
+    height: 60px;
+    background-color: #000000;
+    border: 2px solid #00ff41;
+    color: #00ff41; /* Bright glowing text */
+    font-size: 1.5rem;
+    text-align: right;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    outline: none;
+    box-shadow: inset 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+/* Button Grid Architecture */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Base Button Template */
+.btn {
+    background: #1b1b1b;
+    border: 1px solid #00ff41;
+    color: #00ff41;
+    font-size: 0.95rem; /* Balanced to keep number + text on one line */
+    font-weight: bold;
+    padding: 15px 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #00ff41;
+    color: #000000; /* Inverts colors on hover */
+    box-shadow: 0 0 10px #00ff41;
+}
+
+/* Layout Function Key Overrides */
+.btn.clear {
+    background: #2a0000;
+    border-color: #ff3333;
+    color: #ff3333;
+}
+.btn.clear:hover {
+    background: #ff3333;
+    color: #000000;
+    box-shadow: 0 0 10px #ff3333;
+}
+
+.btn.equal {
+    grid-row: span 2; /* Makes the execute key double height */
+    height: 100%;
+    background: #004411;
+}
+
+/* ==========================================================================
+   2. CUSTOM SEPARATED COLOR CLASSES
+   ========================================================================== */
+.btn.c-red { color: #ff3333; border-color: #ff3333; }
+.btn.c-blue { color: #3333ff; border-color: #3333ff; }
+.btn.c-yellow { color: #ffff33; border-color: #ffff33; }
+.btn.c-orange { color: #ff9933; border-color: #ff9933; }
+.btn.c-green { color: #33ff33; border-color: #33ff33; }
+.btn.c-purple { color: #9933ff; border-color: #9933ff; }
+.btn.c-white { color: #ffffff; border-color: #ffffff; }
+.btn.c-black{ color: #555555; border-color: #555555; }
